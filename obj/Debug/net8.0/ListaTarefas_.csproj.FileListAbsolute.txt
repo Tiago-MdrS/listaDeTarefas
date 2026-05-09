@@ -1,0 +1,14 @@
+C:\Users\tiago\Downloads\ListaTarefas\ListaTarefas\bin\Debug\net8.0\ListaTarefas_.exe
+C:\Users\tiago\Downloads\ListaTarefas\ListaTarefas\bin\Debug\net8.0\ListaTarefas_.deps.json
+C:\Users\tiago\Downloads\ListaTarefas\ListaTarefas\bin\Debug\net8.0\ListaTarefas_.runtimeconfig.json
+C:\Users\tiago\Downloads\ListaTarefas\ListaTarefas\bin\Debug\net8.0\ListaTarefas_.dll
+C:\Users\tiago\Downloads\ListaTarefas\ListaTarefas\bin\Debug\net8.0\ListaTarefas_.pdb
+C:\Users\tiago\Downloads\ListaTarefas\ListaTarefas\obj\Debug\net8.0\ListaTarefas_.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tiago\Downloads\ListaTarefas\ListaTarefas\obj\Debug\net8.0\ListaTarefas_.AssemblyInfoInputs.cache
+C:\Users\tiago\Downloads\ListaTarefas\ListaTarefas\obj\Debug\net8.0\ListaTarefas_.AssemblyInfo.cs
+C:\Users\tiago\Downloads\ListaTarefas\ListaTarefas\obj\Debug\net8.0\ListaTarefas_.csproj.CoreCompileInputs.cache
+C:\Users\tiago\Downloads\ListaTarefas\ListaTarefas\obj\Debug\net8.0\ListaTarefas_.dll
+C:\Users\tiago\Downloads\ListaTarefas\ListaTarefas\obj\Debug\net8.0\refint\ListaTarefas_.dll
+C:\Users\tiago\Downloads\ListaTarefas\ListaTarefas\obj\Debug\net8.0\ListaTarefas_.pdb
+C:\Users\tiago\Downloads\ListaTarefas\ListaTarefas\obj\Debug\net8.0\ListaTarefas_.genruntimeconfig.cache
+C:\Users\tiago\Downloads\ListaTarefas\ListaTarefas\obj\Debug\net8.0\ref\ListaTarefas_.dll
