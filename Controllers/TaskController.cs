@@ -1,7 +1,7 @@
-using ListaTarefas_CSharp_MVC_MVP_MVVM.Presenters;
-using ListaTarefas_CSharp_MVC_MVP_MVVM.Views;
+using ListaTarefas_.Presenters;
+using ListaTarefas_.Views;
 
-namespace ListaTarefas_CSharp_MVC_MVP_MVVM.Controllers;
+namespace ListaTarefas_.Controllers;
 
 // ============================================================
 // CONTROLLER

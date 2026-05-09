@@ -1,6 +1,6 @@
-using ListaTarefas_CSharp_MVC_MVP_MVVM.Models;
+using ListaTarefas_.Models;
 
-namespace ListaTarefas_CSharp_MVC_MVP_MVVM.ViewModels;
+namespace ListaTarefas_.ViewModels;
 
 
 public class TaskViewModel

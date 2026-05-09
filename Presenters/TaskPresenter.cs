@@ -1,7 +1,7 @@
-using ListaTarefas_CSharp_MVC_MVP_MVVM.ViewModels;
-using ListaTarefas_CSharp_MVC_MVP_MVVM.Views;
+using ListaTarefas_.ViewModels;
+using ListaTarefas_.Views;
 
-namespace ListaTarefas_CSharp_MVC_MVP_MVVM.Presenters;
+namespace ListaTarefas_.Presenters;
 
 public class TaskPresenter
 {

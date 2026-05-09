@@ -1,4 +1,4 @@
-namespace ListaTarefas_CSharp_MVC_MVP_MVVM.Models;
+namespace ListaTarefas_.Models;
 
 public class TaskItem
 {

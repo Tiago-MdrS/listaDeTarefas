@@ -1,8 +1,8 @@
-using ListaTarefas_CSharp_MVC_MVP_MVVM.Controllers;
-using ListaTarefas_CSharp_MVC_MVP_MVVM.Models;
-using ListaTarefas_CSharp_MVC_MVP_MVVM.Presenters;
-using ListaTarefas_CSharp_MVC_MVP_MVVM.ViewModels;
-using ListaTarefas_CSharp_MVC_MVP_MVVM.Views;
+using ListaTarefas_.Controllers;
+using ListaTarefas_.Models;
+using ListaTarefas_.Presenters;
+using ListaTarefas_.ViewModels;
+using ListaTarefas_.Views;
 
 // APLICAÇÃO DE LISTA DE TAREFAS USANDO MVC + MVP + MVVM
 // ============================================================
